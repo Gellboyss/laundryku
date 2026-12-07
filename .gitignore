@@ -1,0 +1,45 @@
+# Dependencies
+node_modules/
+vendor/
+
+# Build
+dist/
+build/
+coverage/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+
+# Database files
+*.sqlite
+*.db
+*.sqlite3
+
+# Database dumps
+database/backups/
+backups/
+*.dump
+
+# Private keys
+*.pem
+*.key
+id_rsa
+
+# IDE
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Internal security documentation
+docs/FOUNDATION_AUDIT.md
+docs/FOUNDATION_HARDENING_REPORT.md
+docs/SECURITY_ARCHITECTURE.md
+docs/SECURITY_HARDENING_REPORT.md
